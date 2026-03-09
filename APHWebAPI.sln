@@ -1,9 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36915.13 d17.14
+VisualStudioVersion = 17.14.36915.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentWebAPI", "StudentWebAPI\StudentWebAPI.csproj", "{209D2AAC-ECDD-4C55-B2FE-A925986334AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentWebApi.Dapper", "StudentWebApi.Dapper\StudentWebApi.Dapper.csproj", "{A8E3154E-6617-46AD-B33A-C550A2747087}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DBAccess", "DBAccess\DBAccess.csproj", "{1C6DF287-EBE8-4615-BE78-4F34D40B28F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentWebAPI.EFcore", "StudentWebAPI.EFcore\StudentWebAPI.EFcore.csproj", "{C636ADCD-DB45-4FEB-A969-125CEA07D381}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +21,18 @@ Global
 		{209D2AAC-ECDD-4C55-B2FE-A925986334AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{209D2AAC-ECDD-4C55-B2FE-A925986334AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{209D2AAC-ECDD-4C55-B2FE-A925986334AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A8E3154E-6617-46AD-B33A-C550A2747087}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8E3154E-6617-46AD-B33A-C550A2747087}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8E3154E-6617-46AD-B33A-C550A2747087}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8E3154E-6617-46AD-B33A-C550A2747087}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1C6DF287-EBE8-4615-BE78-4F34D40B28F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C6DF287-EBE8-4615-BE78-4F34D40B28F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C6DF287-EBE8-4615-BE78-4F34D40B28F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C6DF287-EBE8-4615-BE78-4F34D40B28F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C636ADCD-DB45-4FEB-A969-125CEA07D381}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C636ADCD-DB45-4FEB-A969-125CEA07D381}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C636ADCD-DB45-4FEB-A969-125CEA07D381}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C636ADCD-DB45-4FEB-A969-125CEA07D381}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

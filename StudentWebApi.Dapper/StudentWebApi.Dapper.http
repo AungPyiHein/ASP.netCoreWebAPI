@@ -1,0 +1,6 @@
+@StudentWebApi.Dapper_HostAddress = http://localhost:5019
+
+GET {{StudentWebApi.Dapper_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

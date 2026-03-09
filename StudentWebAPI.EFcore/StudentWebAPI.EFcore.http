@@ -1,0 +1,6 @@
+@StudentWebAPI.EFcore_HostAddress = http://localhost:5118
+
+GET {{StudentWebAPI.EFcore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
